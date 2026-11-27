@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahfuz Tawhid · Web Designer &amp; Digital Marketer, Dhaka</title>
+<meta name="description" content="Mahfuz Tawhid builds fast websites, online shops and web apps, and runs Meta ads with server-side tracking. Based in Dhaka, Bangladesh.">
+<meta property="og:title" content="Mahfuz Tawhid · Web Designer & Digital Marketer">
+<meta property="og:description" content="Websites, online shops, web apps and Meta ads with tracking you can trust. Dhaka, Bangladesh.">
+<meta property="og:image" content="https://mahfuz-tawhid.netlify.app/assets/img/og.jpg">
+<meta property="og:url" content="https://mahfuz-tawhid.netlify.app/">
+<meta name="theme-color" content="#999D9E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231C1D20'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EMT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero.webp" media="(min-width: 700px)">
+<link rel="preload" as="image" href="assets/img/hero-sm.webp" media="(max-width: 699px)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Opening: hello in many languages -->
+<div class="loader" id="loader" aria-hidden="true">
+  <p class="loader__word"><span class="dot"></span><span id="loaderWord">Hello</span></p>
+  <svg class="loader__curve" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0 0 Q500 100 1000 0 L1000 0 L0 0Z"/></svg>
+</div>
+
+<!-- Top bar (inside the hero) -->
+<header class="top">
+  <a class="brand magnetic" href="#top"><span class="brand__c">©</span><span class="brand__roll"><span>Made by Tawhid</span><span>Mahfuz Tawhid</span></span></a>
+  <nav class="top__nav" aria-label="Main">
+    <a class="magnetic" href="#work">Work</a>
+    <a class="magnetic" href="#about">About</a>
+    <a class="magnetic" href="#contact">Contact</a>
+  </nav>
+  <button class="top__menu" type="button" aria-label="Open menu" data-open-menu>Menu</button>
+</header>
+
+<!-- Floating round menu button (appears on scroll) -->
+<button class="fab" id="fab" type="button" aria-label="Open menu" data-open-menu>
+  <span class="fab__lines"></span>
+</button>
+
+<!-- Slide-in menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__panel">
+    <p class="menu__label">Navigation</p>
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#top" data-close>Home</a>
+      <a href="#work" data-close>Work</a>
+      <a href="#about" data-close>About</a>
+      <a href="#contact" data-close>Contact</a>
+    </nav>
+    <p class="menu__label">Socials</p>
+    <div class="menu__socials">
+      <a href="https://www.linkedin.com/in/mahfuz-tawhid-4633b132a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.facebook.com/Mahfuz.Tawhid.1467/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/celestial.mahfuz/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://github.com/mahfuzurrahman1467-tech" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <div class="menu__shade" data-close></div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__marquee" aria-hidden="true">
+      <div class="hero__track" id="marquee">
+        <span>Mahfuz Tawhid —</span><span>Mahfuz Tawhid —</span>
+      </div>
+    </div>
+    <picture class="hero__photo">
+      <source media="(max-width: 699px)" srcset="assets/img/hero-sm.webp">
+      <img src="assets/img/hero.webp" alt="Mahfuz Tawhid" width="1065" height="1295" fetchpriority="high">
+    </picture>
+    <div class="hero__place">
+      <p>Based in<br>Dhaka,<br>Bangladesh</p>
+      <span class="globe" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></svg>
+      </span>
+    </div>
+    <div class="hero__role">
+      <svg class="hero__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 8v10H8"/></svg>
+      <h1><span>Web Designer</span><span>&amp; Digital Marketer</span></h1>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro" id="about-intro">
+    <div class="wrap intro__grid">
+      <p class="intro__big" data-words>I build websites that look good and bring in customers. Fast, owned from start to finish, and built around what your customer needs to see before they buy.</p>
+      <div class="intro__side">
+        <p>Design, marketing and app building in one person, so nothing gets lost between a designer, a developer and an ads manager.</p>
+        <a class="round round--dark magnetic" href="#about"><span>About me</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="work__head">
+        <p class="label">Recent work</p>
+        <div class="work__toggle" role="group" aria-label="Show work as">
+          <button type="button" class="is-on" data-view="list" aria-pressed="true">List</button>
+          <button type="button" data-view="grid" aria-pressed="false">Grid</button>
+        </div>
+      </div>
+
+      <ul class="work__list" id="workList">
+        <li class="proj" data-img="assets/img/w-morrow.webp" data-bg="#2C3E7B">
+          <a href="https://morrow-demo.netlify.app" target="_blank" rel="noopener">
+            <span class="proj__thumb" style="--bg:#2C3E7B"><img src="assets/img/w-morrow.webp" alt="Morrow coffee house website" loading="lazy" width="1200" height="675"></span>
+            <span class="proj__name">Morrow</span>
+            <span class="proj__what">Coffee house website</span>
+            <span class="proj__role">Design &amp; Development</span>
+          </a>
+        </li>
+        <li class="proj" data-img="assets/img/w-lihan.webp" data-bg="#094C45">
+          <a href="https://lihan-demo.netlify.app" target="_blank" rel="noopener">
+            <span class="proj__thumb" style="--bg:#094C45"><img src="assets/img/w-lihan.webp" alt="Lihan Lifestyle abaya shop website" loading="lazy" width="1200" height="675"></span>
+            <span class="proj__name">Lihan Lifestyle</span>
+            <span class="proj__what">Abaya &amp; borqa online shop</span>
+            <span class="proj__role">Design &amp; Development</span>
+          </a>
+        </li>
+        <li class="proj" data-img="assets/img/w-mostakim.webp" data-bg="#3A3A3A">
+          <a href="https://mostakim-demo.netlify.app" target="_blank" rel="noopener">
+            <span class="proj__thumb" style="--bg:#3A3A3A"><img src="assets/img/w-mostakim.webp" alt="Md. Mostakimul Islam portfolio website" loading="lazy" width="1200" height="675"></span>
+            <span class="proj__name">Mostakim</span>
+            <span class="proj__what">Personal portfolio</span>
+            <span class="proj__role">Design &amp; Development</span>
+          </a>
+        </li>
+        <li class="proj" data-img="assets/img/w-forma.webp" data-bg="#2A1C13">
+          <a href="https://forma-woodworks.netlify.app" target="_blank" rel="noopener">
+            <span class="proj__thumb" style="--bg:#2A1C13"><img src="assets/img/w-forma.webp" alt="Forma solid wood furniture website" loading="lazy" width="1200" height="675"></span>
+            <span class="proj__name">Forma</span>
+            <span class="proj__what">Furniture brand site + WooCommerce shop</span>
+            <span class="proj__role">Design, Development &amp; Tracking</span>
+          </a>
+        </li>
+        <li class="proj proj--private" data-img="assets/img/w-portal.webp" data-bg="#1C1D20">
+          <div class="proj__inner" tabindex="0">
+            <span class="proj__thumb" style="--bg:#1C1D20"><img src="assets/img/w-portal.webp" alt="Ad account portal web app" loading="lazy" width="1200" height="675"></span>
+            <span class="proj__name">Ad Account Portal</span>
+            <span class="proj__what">Web app with logins, wallet &amp; admin · private client app</span>
+            <span class="proj__role">App Building</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Hover preview (laptops) -->
+  <div class="peek" id="peek" aria-hidden="true">
+    <div class="peek__frame"><div class="peek__strip" id="peekStrip"></div></div>
+  </div>
+  <div class="cursor-view" id="cursorView" aria-hidden="true">View</div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="label">What I do</p>
+      <div class="svc">
+        <article class="svc__row">
+          <h2>Web Design</h2>
+          <p>Fast, phone-first websites and online shops that turn visitors into WhatsApp messages and orders.</p>
+          <ul class="tags"><li>HTML · CSS · JS</li><li>GSAP motion</li><li>WordPress</li><li>WooCommerce</li></ul>
+        </article>
+        <article class="svc__row">
+          <h2>Digital Marketing</h2>
+          <p>Meta ads with tracking you can trust, so every taka you spend is measured, not guessed.</p>
+          <ul class="tags"><li>Meta Ads</li><li>Google Tag Manager</li><li>Stape server-side</li><li>Conversions API</li></ul>
+        </article>
+        <article class="svc__row">
+          <h2>App Building</h2>
+          <p>Web apps with logins, dashboards and real data, for businesses that have outgrown spreadsheets.</p>
+          <ul class="tags"><li>Supabase</li><li>Auth &amp; roles</li><li>Admin panels</li><li>Netlify</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHONE DECK (Theme 08 move: tilted 3D cards over a sliding sentence) -->
+  <section class="deck" id="phones">
+    <div class="deck__marquee" aria-hidden="true">
+      <div class="deck__track" id="deckTrack"><span>Design that sells <em>without</em> compromise —&nbsp;</span><span>Design that sells <em>without</em> compromise —&nbsp;</span></div>
+    </div>
+    <div class="wrap deck__head">
+      <p class="label">Built phone-first</p>
+      <p class="deck__hint">Point at a phone, swipe or use the arrows</p>
+    </div>
+    <div class="deck__stage" id="deckStage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Phone views of my websites">
+      <div class="deck__cards" id="deckCards">
+        <figure class="card" data-name="Morrow" data-what="Coffee house website" data-url="https://morrow-demo.netlify.app"><img src="assets/img/p-morrow.webp" alt="Morrow website on a phone" width="390" height="800" draggable="false"></figure>
+        <figure class="card" data-name="Lihan Lifestyle" data-what="Abaya &amp; borqa online shop" data-url="https://lihan-demo.netlify.app"><img src="assets/img/p-lihan.webp" alt="Lihan Lifestyle shop on a phone" width="390" height="800" draggable="false"></figure>
+        <figure class="card" data-name="Mostakim" data-what="Personal portfolio" data-url="https://mostakim-demo.netlify.app"><img src="assets/img/p-mostakim.webp" alt="Mostakim portfolio on a phone" width="390" height="800" draggable="false"></figure>
+        <figure class="card" data-name="Forma" data-what="Furniture brand site" data-url="https://forma-woodworks.netlify.app"><img src="assets/img/p-forma.webp" alt="Forma furniture website on a phone" width="390" height="800" draggable="false"></figure>
+        <figure class="card" data-name="Ad Account Portal" data-what="Private client web app" data-url=""><img src="assets/img/p-portal.webp" alt="Ad account portal login on a phone" width="390" height="800" draggable="false"></figure>
+      </div>
+    </div>
+    <div class="wrap deck__bar">
+      <button class="deck__btn" type="button" id="deckPrev" aria-label="Previous site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="deck__info" aria-live="polite">
+        <p class="deck__name" id="deckName">Morrow</p>
+        <p class="deck__what" id="deckWhat">Coffee house website</p>
+      </div>
+      <a class="deck__open" id="deckOpen" href="https://morrow-demo.netlify.app" target="_blank" rel="noopener">Open site</a>
+      <button class="deck__btn" type="button" id="deckNext" aria-label="Next site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="deck__dots" id="deckDots" aria-hidden="true"></div>
+  </section>
+
+  <!-- HOW I WORK (Theme 11 move: expanding cards) -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="how__head">
+        <p class="label">How I work</p>
+        <h2 class="how__title">Four steps, <em>no surprises.</em></h2>
+      </div>
+      <div class="how__cards" id="howCards">
+        <article class="hc is-on" tabindex="0">
+          <img class="hc__img" src="assets/img/s-listen.webp" alt="Two people talking over tea while one takes notes" loading="lazy">
+          <span class="hc__n">1</span>
+          <div class="hc__body"><h3>Listen</h3><p>What does your customer need to see before they buy? We start there, not with colours.</p></div>
+        </article>
+        <article class="hc" tabindex="0">
+          <img class="hc__img" src="assets/img/s-plan.webp" alt="Paper sketches of a phone website with sticky notes" loading="lazy">
+          <span class="hc__n">2</span>
+          <div class="hc__body"><h3>Plan</h3><p>A short plan and a first look you approve before anything gets built.</p></div>
+        </article>
+        <article class="hc" tabindex="0">
+          <img class="hc__img" src="assets/img/s-build.webp" alt="A website on a laptop and the same site on a phone" loading="lazy">
+          <span class="hc__n">3</span>
+          <div class="hc__body"><h3>Build</h3><p>Phone-first, fast, checked on real screens. You see progress as it happens.</p></div>
+        </article>
+        <article class="hc" tabindex="0">
+          <img class="hc__img" src="assets/img/s-track.webp" alt="Analytics charts on a laptop at night" loading="lazy">
+          <span class="hc__n">4</span>
+          <div class="hc__body"><h3>Track &amp; improve</h3><p>Tracking goes in on day one: Tag Manager, a Stape server and Meta's Conversions API, so every order is counted even when browsers block ads.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT (Theme 12 + 07 moves: one sentence per screen on an aurora glow, decoding facts) -->
+  <section class="story" id="about">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap story__lines">
+      <p class="label label--light">About</p>
+      <p class="story__line" data-light>I get things done, <em>and I own them.</em></p>
+      <p class="story__line" data-light>From the first call to the last fix, your project is <em>mine to finish.</em></p>
+      <p class="story__line" data-light>I learn whatever the job needs, and build every site around <em>the people who use it.</em></p>
+    </div>
+    <div class="wrap story__me">
+      <figure class="story__photo"><img src="assets/img/about.webp" alt="Mahfuz Tawhid in a black suit outside a store in Dhaka" loading="lazy" width="1122" height="1402"></figure>
+      <div class="story__text">
+        <p class="story__intro">I'm Mahfuz Tawhid, a web designer and digital marketer from Dhaka. Every client is different, so I adapt to how you work, not the other way round.</p>
+        <dl class="facts">
+          <div><dt>Experience</dt><dd data-decode>3 years</dd></div>
+          <div><dt>Languages</dt><dd data-decode>English · Bangla</dd></div>
+          <div><dt>Based in</dt><dd data-decode>Dhaka, Bangladesh</dd></div>
+          <div><dt>Open to</dt><dd data-decode>Freelance &amp; full-time roles</dd></div>
+        </dl>
+        <a class="round round--blue magnetic" href="#contact"><span>Let's talk</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (Theme 04 spinning sticker + Morrow rising wordmark) -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label label--light">Contact</p>
+      <h2 class="contact__title" data-rise>Have a project in mind? <em>Let's talk.</em></h2>
+      <div class="contact__row">
+        <div class="sticker" id="sticker">
+          <svg class="sticker__ring" id="stickerRing" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ringPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+            <text><textPath href="#ringPath">Open for freelance &amp; full-time work · Open for freelance &amp; full-time work · </textPath></text>
+          </svg>
+          <a class="sticker__btn" href="https://wa.me/8801805133473?text=Hi%20Tawhid%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg>
+            <span>Message on WhatsApp</span>
+          </a>
+        </div>
+        <div class="contact__links">
+          <button class="pill pill--copy magnetic" type="button" data-copy="mahfuztawhid1939@gmail.com">
+            <span class="pill__main">mahfuztawhid1939@gmail.com</span>
+            <span class="pill__hint" aria-live="polite">Tap to copy</span>
+          </button>
+          <a class="pill magnetic" href="tel:+8801805133473"><span class="pill__main">+880 1805 133473</span><span class="pill__hint">Call</span></a>
+        </div>
+      </div>
+      <div class="contact__foot">
+        <div>
+          <p class="foot__k">Version</p>
+          <p>2026 © Mahfuz Tawhid</p>
+        </div>
+        <div>
+          <p class="foot__k">Local time</p>
+          <p id="clock">Dhaka</p>
+        </div>
+        <div class="foot__socials">
+          <p class="foot__k">Socials</p>
+          <p>
+            <a href="https://www.linkedin.com/in/mahfuz-tawhid-4633b132a/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.facebook.com/Mahfuz.Tawhid.1467/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/celestial.mahfuz/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://github.com/mahfuzurrahman1467-tech" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <p class="bigname" id="bigname" aria-hidden="true"><span>T</span><span>A</span><span>W</span><span>H</span><span>I</span><span>D</span></p>
+  </section>
+</main>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
